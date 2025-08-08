@@ -16,7 +16,7 @@ const featuredProducts = [
   {
     name: "Pro Nexa® Mattress",
     description: "Experience enhanced comfort with our advanced SmartGRID technology for a restful sleep.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1583535045024-e2479a694777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxNYXR0cmVzc3xlbnwwfHx8fDE3NTQ2NTA1NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "mattress bedroom",
     slug: "ortho-support-mattress"
   },
@@ -45,12 +45,12 @@ export default function Home() {
                 <CarouselContent>
                     <CarouselItem>
                         <div className="relative w-full h-[500px]">
-                            <Image src="https://placehold.co/1600x500.png" alt="Promotional Banner 1" layout="fill" objectFit="cover" data-ai-hint="bedroom furniture" />
+                            <Image src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwZnVybml0dXJlfGVufDB8fHx8MTc1NDY0OTU2N3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Promotional Banner 1" layout="fill" objectFit="cover" data-ai-hint="bedroom furniture" />
                             <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center text-white p-4">
-                                <h1 className="text-4xl md:text-6xl font-bold">Elevate Your Sleep</h1>
-                                <p className="mt-4 text-lg md:text-xl max-w-2xl">Discover the secret to a rejuvenating night's sleep with our premium mattresses.</p>
-                                <Button className="mt-6 bg-primary hover:bg-primary/80" asChild>
-                                    <Link href="/products">Shop Now</Link>
+                                <h1 className="text-4xl md:text-6xl font-bold font-headline">Unmatched Comfort</h1>
+                                <p className="mt-4 text-lg md:text-xl max-w-2xl">Pillows & bedding designed for your ultimate comfort and luxury.</p>
+                                <Button className="mt-6" asChild>
+                                    <Link href="/products">Explore Collection</Link>
                                 </Button>
                             </div>
                         </div>
@@ -59,9 +59,9 @@ export default function Home() {
                         <div className="relative w-full h-[500px]">
                             <Image src="https://placehold.co/1600x500.png" alt="Promotional Banner 2" layout="fill" objectFit="cover" data-ai-hint="mattress bedroom" />
                             <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center text-white p-4">
-                                <h1 className="text-4xl md:text-6xl font-bold">The Perfect Mattress</h1>
+                                <h1 className="text-4xl md:text-6xl font-bold font-headline">The Perfect Mattress</h1>
                                 <p className="mt-4 text-lg md:text-xl max-w-2xl">Engineered for your comfort and support. Find your perfect match.</p>
-                                <Button className="mt-6 bg-primary hover:bg-primary/80" asChild>
+                                <Button className="mt-6" asChild>
                                     <Link href="/products">Explore Mattresses</Link>
                                 </Button>
                             </div>
@@ -90,7 +90,7 @@ export default function Home() {
 
         <section id="featured" className="w-full py-12 md:py-16 bg-secondary">
           <div className="container mx-auto px-4 md:px-6">
-            <h2 className="text-3xl font-bold text-center mb-8">Discover Our Range</h2>
+            <h2 className="text-3xl font-bold text-center mb-8 font-headline">Discover Our Range</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {featuredProducts.map((product) => (
                 <Card key={product.name} className="overflow-hidden group">
@@ -99,7 +99,7 @@ export default function Home() {
                         <Image src={product.image} alt={product.name} layout="fill" objectFit="cover" data-ai-hint={product.dataAiHint} className="group-hover:scale-105 transition-transform duration-300" />
                     </div>
                     <div className="p-6">
-                      <h3 className="text-2xl font-bold">{product.name}</h3>
+                      <h3 className="text-2xl font-bold font-headline">{product.name}</h3>
                       <p className="text-muted-foreground mt-2">{product.description}</p>
                       <Button variant="link" className="p-0 h-auto mt-4 text-primary" asChild>
                         <Link href={`/products/${product.slug}`}>Shop Now &rarr;</Link>
@@ -129,7 +129,7 @@ export default function Home() {
           <div className="container mx-auto px-4 md:px-6">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <h2 className="text-3xl font-bold">SmartGRID Technology</h2>
+                <h2 className="text-3xl font-bold font-headline">SmartGRID Technology</h2>
                 <p className="text-muted-foreground mt-4 text-lg">
                   The only mattress that intelligently adapts to your body shape. The SmartGRID with 2500+ air channels has a soft and cushioning feel. It provides comfort to your body parts like hips, shoulders, and maintains a firm posture for your back.
                 </p>
