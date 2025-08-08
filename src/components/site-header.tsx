@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Search, MapPin, User, Heart, ShoppingCart, Menu } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -39,6 +39,9 @@ export function SiteHeader() {
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
+                <SheetHeader>
+                    <SheetTitle className="sr-only">Menu</SheetTitle>
+                </SheetHeader>
               <Link href="/" className="flex items-center space-x-2">
                  <span className="font-bold text-lg">Vigneshwaran</span>
               </Link>
