@@ -7,7 +7,6 @@ import { Search, MapPin, User, Heart, ShoppingCart, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
-import Image from "next/image";
 
 const navLinks = [
   { href: "/products", label: "Mattress" },
@@ -41,7 +40,7 @@ export function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
               <Link href="/" className="flex items-center space-x-2">
-                 <Image src="https://placehold.co/150x50.png" width={120} height={40} alt="Sleepwell Logo" data-ai-hint="logo" />
+                 <span className="font-bold text-lg">Vigneshwaran</span>
               </Link>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
                 <div className="flex flex-col space-y-3">
@@ -62,7 +61,7 @@ export function SiteHeader() {
             </SheetContent>
           </Sheet>
           <Link href="/" className="mr-6 flex items-center space-x-2">
-             <Image src="https://placehold.co/150x50.png" width={150} height={50} alt="Sleepwell Logo" data-ai-hint="logo" />
+             <span className="font-bold text-xl">Vigneshwaran</span>
           </Link>
         </div>
         
