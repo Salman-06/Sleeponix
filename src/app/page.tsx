@@ -57,12 +57,12 @@ export default function Home() {
                     </CarouselItem>
                     <CarouselItem>
                         <div className="relative w-full h-[500px]">
-                            <Image src="https://placehold.co/1600x500.png" alt="Promotional Banner 2" layout="fill" objectFit="cover" data-ai-hint="living room" />
+                            <Image src="https://placehold.co/1600x500.png" alt="Promotional Banner 2" layout="fill" objectFit="cover" data-ai-hint="mattress bedroom" />
                             <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center text-white p-4">
-                                <h1 className="text-4xl md:text-6xl font-bold">Unmatched Comfort</h1>
-                                <p className="mt-4 text-lg md:text-xl max-w-2xl">Pillows & bedding designed for your ultimate comfort and luxury.</p>
+                                <h1 className="text-4xl md:text-6xl font-bold">The Perfect Mattress</h1>
+                                <p className="mt-4 text-lg md:text-xl max-w-2xl">Engineered for your comfort and support. Find your perfect match.</p>
                                 <Button className="mt-6 bg-primary hover:bg-primary/80" asChild>
-                                    <Link href="/products">Explore Collection</Link>
+                                    <Link href="/products">Explore Mattresses</Link>
                                 </Button>
                             </div>
                         </div>
