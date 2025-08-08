@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search, MapPin, User, Heart, ShoppingCart, Menu } from "lucide-react";
+import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
@@ -20,6 +21,9 @@ const navLinks = [
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const [isSheetOpen, setIsSheetOpen] = useState(false);
+
+  const closeSheet = () => setIsSheetOpen(false);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -28,7 +32,7 @@ export function SiteHeader() {
       </div>
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <div className="flex items-center">
-          <Sheet>
+          <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
             <SheetTrigger asChild>
               <Button
                 variant="ghost"
@@ -42,7 +46,7 @@ export function SiteHeader() {
                 <SheetHeader>
                     <SheetTitle className="sr-only">Menu</SheetTitle>
                 </SheetHeader>
-              <Link href="/" className="flex items-center space-x-2">
+              <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
                  <span className="font-bold text-lg">Vigneshwaran</span>
               </Link>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
@@ -51,6 +55,7 @@ export function SiteHeader() {
                     <Link
                       key={link.href + link.label}
                       href={link.href}
+                      onClick={closeSheet}
                       className={cn(
                         "transition-colors hover:text-primary",
                         pathname === link.href ? "text-primary font-semibold" : "text-muted-foreground"
