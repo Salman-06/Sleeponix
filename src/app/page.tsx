@@ -45,7 +45,7 @@ export default function Home() {
                 <CarouselContent>
                     <CarouselItem>
                         <div className="relative w-full h-[500px]">
-                            <Image src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwZnVybml0dXJlfGVufDB8fHx8MTc1NDY0OTU2N3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Promotional Banner 1" layout="fill" objectFit="cover" data-ai-hint="bedroom furniture" />
+                            <Image src="https://images.unsplash.com/photo-1566377425882-99d8883b8744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21mb3J0YWJsZSUyMG1hdHRyZXNzfGVufDB8fHx8MTc1NDY1MDYxN3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Promotional Banner 1" layout="fill" objectFit="cover" data-ai-hint="bedroom furniture" />
                             <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center text-white p-4">
                                 <h1 className="text-4xl md:text-6xl font-bold font-headline">Unmatched Comfort</h1>
                                 <p className="mt-4 text-lg md:text-xl max-w-2xl">Pillows & bedding designed for your ultimate comfort and luxury.</p>
@@ -57,7 +57,7 @@ export default function Home() {
                     </CarouselItem>
                     <CarouselItem>
                         <div className="relative w-full h-[500px]">
-                            <Image src="https://placehold.co/1600x500.png" alt="Promotional Banner 2" layout="fill" objectFit="cover" data-ai-hint="mattress bedroom" />
+                            <Image src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXR0cmVzcyUyMGJ FRANzYWxlfGVufDB8fHx8MTc1NDY1MDc3OXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Promotional Banner 2" layout="fill" objectFit="cover" data-ai-hint="mattress bed" />
                             <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center text-white p-4">
                                 <h1 className="text-4xl md:text-6xl font-bold font-headline">The Perfect Mattress</h1>
                                 <p className="mt-4 text-lg md:text-xl max-w-2xl">Engineered for your comfort and support. Find your perfect match.</p>
