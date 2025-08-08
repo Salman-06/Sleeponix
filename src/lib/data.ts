@@ -35,7 +35,7 @@ export const products: Product[] = [
         "Hypoallergenic and dust mite resistant.",
         "Breathable, removable cover."
     ],
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1629949009765-40fc74c9ec21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxQaWxsb3d8ZW58MHx8fHwxNzU0NjUyOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "pillow bed",
     gallery: [
       { url: "https://placehold.co/600x400.png", hint: "pillow closeup" },
@@ -55,7 +55,7 @@ export const products: Product[] = [
         "Zero partner disturbance.",
         "10-year warranty."
     ],
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1583535045024-e2479a694777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxNYXR0cmVzc3xlbnwwfHx8fDE3NTQ2NTA1NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "mattress bedroom",
     gallery: [
       { url: "https://placehold.co/600x400.png", hint: "mattress layers" },
