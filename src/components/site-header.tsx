@@ -2,18 +2,21 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BedDouble, Menu } from "lucide-react";
+import { Search, MapPin, User, Heart, ShoppingCart, Menu } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/products", label: "Products" },
-  { href: "/personalized-solutions", label: "Personalized Solutions" },
-  { href: "/blog", label: "Blog" },
-  { href: "/contact", label: "Contact" },
+  { href: "/products", label: "Mattress" },
+  { href: "/products", label: "Pillows & Bedding" },
+  { href: "#", label: "Smart Grid" },
+  { href: "#", label: "Sleepwell For Hotels" },
+  { href: "#", label: "Offers" },
+  { href: "#", label: "Sleepwell World" },
+  { href: "/personalized-solutions", label: "Sleep Pro" },
 ];
 
 export function SiteHeader() {
@@ -21,33 +24,16 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center justify-between">
+      <div className="bg-primary text-primary-foreground text-center text-sm p-2">
+        <p>Upto 50% off | <Link href="#" className="underline">Shop Now</Link></p>
+      </div>
+      <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <div className="flex items-center">
-          <Link href="/" className="mr-6 flex items-center space-x-2">
-            <BedDouble className="h-6 w-6 text-primary" />
-            <span className="hidden font-bold sm:inline-block">Vigneshwaran</span>
-          </Link>
-          <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={cn(
-                  "transition-colors hover:text-primary",
-                  pathname === link.href ? "text-primary" : "text-muted-foreground"
-                )}
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-        <div className="flex items-center md:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <Button
                 variant="ghost"
-                className="px-0 text-base hover:bg-transparent focus-visible:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0"
+                className="px-0 text-base hover:bg-transparent focus-visible:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0 lg:hidden mr-4"
               >
                 <Menu className="h-6 w-6" />
                 <span className="sr-only">Toggle Menu</span>
@@ -55,14 +41,13 @@ export function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
               <Link href="/" className="flex items-center space-x-2">
-                <BedDouble className="h-6 w-6 text-primary" />
-                <span className="font-bold">Vigneshwaran</span>
+                 <Image src="https://placehold.co/150x50.png" width={120} height={40} alt="Sleepwell Logo" data-ai-hint="logo" />
               </Link>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
                 <div className="flex flex-col space-y-3">
                   {navLinks.map((link) => (
                     <Link
-                      key={link.href}
+                      key={link.href + link.label}
                       href={link.href}
                       className={cn(
                         "transition-colors hover:text-primary",
@@ -76,12 +61,42 @@ export function SiteHeader() {
               </div>
             </SheetContent>
           </Sheet>
-        </div>
-        <div className="flex items-center justify-end md:hidden">
-          <Link href="/" className="flex items-center space-x-2">
-            <BedDouble className="h-6 w-6 text-primary" />
-            <span className="font-bold">Vigneshwaran</span>
+          <Link href="/" className="mr-6 flex items-center space-x-2">
+             <Image src="https://placehold.co/150x50.png" width={150} height={50} alt="Sleepwell Logo" data-ai-hint="logo" />
           </Link>
+        </div>
+        
+        <nav className="hidden items-center space-x-6 text-sm font-medium lg:flex">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href + link.label}
+                href={link.href}
+                className={cn(
+                  "transition-colors hover:text-primary",
+                  pathname === link.href ? "text-primary" : "text-foreground"
+                )}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+
+        <div className="flex items-center justify-end space-x-4">
+          <Button variant="ghost" size="icon" className="hidden md:inline-flex">
+            <Search className="h-5 w-5" />
+          </Button>
+          <Button variant="ghost" size="icon" className="hidden md:inline-flex">
+            <MapPin className="h-5 w-5" />
+          </Button>
+          <Button variant="ghost" size="icon">
+            <User className="h-5 w-5" />
+          </Button>
+          <Button variant="ghost" size="icon" className="hidden md:inline-flex">
+            <Heart className="h-5 w-5" />
+          </Button>
+          <Button variant="ghost" size="icon">
+            <ShoppingCart className="h-5 w-5" />
+          </Button>
         </div>
       </div>
     </header>
