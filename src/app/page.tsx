@@ -47,8 +47,8 @@ export default function Home() {
                         <div className="relative w-full h-[500px]">
                             <Image src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXR0cmVzc3xlbnwwfHx8fDE3NTQ2NTEwMDl8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Promotional Banner 1" layout="fill" objectFit="cover" data-ai-hint="bedroom furniture" />
                             <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center text-white p-4">
-                                <h1 className="text-4xl md:text-6xl font-bold font-headline">Crafted for Comfort</h1>
-                                <p className="mt-4 text-lg md:text-xl max-w-2xl">Our mattresses are engineered for a rejuvenating sleep experience.</p>
+                                <h1 className="text-4xl md:text-6xl font-bold font-headline">Unmatched Comfort</h1>
+                                <p className="mt-4 text-lg md:text-xl max-w-2xl">Pillows & bedding designed for your ultimate comfort and luxury.</p>
                                 <Button className="mt-6" asChild>
                                     <Link href="/products">Explore Collection</Link>
                                 </Button>
@@ -138,7 +138,7 @@ export default function Home() {
                 </Button>
               </div>
               <div>
-                <Image src="https://placehold.co/600x400.png" alt="SmartGRID Technology" width={600} height={400} className="rounded-lg shadow-lg" data-ai-hint="mattress technology" />
+                <Image src="https://images.unsplash.com/photo-1583535045024-e2479a694777?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxNYXR0cmVzc3xlbnwwfHx8fDE3NTQ2NTA1NzF8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="SmartGRID Technology" width={600} height={400} className="rounded-lg shadow-lg" data-ai-hint="mattress technology" />
               </div>
             </div>
           </div>
