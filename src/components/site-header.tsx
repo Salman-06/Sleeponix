@@ -21,8 +21,8 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center">
-        <div className="mr-4 hidden md:flex">
+      <div className="container flex h-16 items-center justify-between">
+        <div className="mr-4 hidden md:flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <BedDouble className="h-6 w-6 text-primary" />
             <span className="hidden font-bold sm:inline-block">Vigneshwaran</span>
@@ -42,7 +42,7 @@ export function SiteHeader() {
             ))}
           </nav>
         </div>
-        <div className="flex w-full items-center justify-between md:hidden">
+        <div className="flex items-center md:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <Button
@@ -76,10 +76,12 @@ export function SiteHeader() {
               </div>
             </SheetContent>
           </Sheet>
-          <Link href="/" className="flex items-center space-x-2">
-            <BedDouble className="h-6 w-6 text-primary" />
-            <span className="font-bold">Vigneshwaran</span>
-          </Link>
+        </div>
+        <div className="flex items-center md:hidden">
+            <Link href="/" className="flex items-center space-x-2">
+                <BedDouble className="h-6 w-6 text-primary" />
+                <span className="font-bold">Vigneshwaran</span>
+            </Link>
         </div>
       </div>
     </header>
