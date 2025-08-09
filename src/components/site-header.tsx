@@ -41,7 +41,7 @@ export function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
                 <SheetHeader>
-                    <SheetTitle>Menu</SheetTitle>
+                    <SheetTitle className="sr-only">Menu</SheetTitle>
                 </SheetHeader>
               <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
                  <span className="font-bold text-lg">Vigneshwaran</span>
