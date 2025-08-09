@@ -95,7 +95,7 @@ export const products: Product[] = [
         "Ultra-soft micro-plush cover.",
         "Available in multiple weights."
     ],
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1641644785726-26ec66bfce73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMnx8QmxhbmtldHxlbnwwfHx8fDE3NTQ3NDc3MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "blanket bed",
     gallery: [
       { url: "https://placehold.co/600x400.png", hint: "person using blanket" },
