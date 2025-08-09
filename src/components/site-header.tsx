@@ -10,13 +10,10 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/co
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: "/products", label: "Mattress" },
-  { href: "/products", label: "Pillows & Bedding" },
-  { href: "#", label: "Smart Grid" },
-  { href: "#", label: "Sleepwell For Hotels" },
-  { href: "#", label: "Offers" },
-  { href: "#", label: "Sleepwell World" },
-  { href: "/personalized-solutions", label: "Sleep Pro" },
+  { href: "/products", label: "Products" },
+  { href: "/blog", label: "Blog" },
+  { href: "/personalized-solutions", label: "Personalized Solutions" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export function SiteHeader() {
@@ -28,7 +25,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="bg-primary text-primary-foreground text-center text-sm p-2">
-        <p>Upto 50% off | <Link href="#" className="underline">Shop Now</Link></p>
+        <p>Upto 50% off | <Link href="/products" className="underline">Shop Now</Link></p>
       </div>
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <div className="flex items-center">
@@ -44,7 +41,7 @@ export function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
                 <SheetHeader>
-                    <SheetTitle className="sr-only">Menu</SheetTitle>
+                    <SheetTitle>Menu</SheetTitle>
                 </SheetHeader>
               <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
                  <span className="font-bold text-lg">Vigneshwaran</span>
