@@ -4,7 +4,7 @@ export default function AboutPage() {
   return (
     <div className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
       <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold font-headline tracking-tight sm:text-5xl">About Vigneshwaran Sleep Solutions</h1>
+        <h1 className="text-4xl font-bold font-headline tracking-tight sm:text-5xl">About Sleeponix Industries</h1>
         <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
           Your trusted partner in achieving the perfect night's sleep.
         </p>
@@ -24,7 +24,7 @@ export default function AboutPage() {
         <div className="prose prose-lg dark:prose-invert max-w-none mx-auto text-foreground">
           <h2 className="text-3xl font-headline">Our Story</h2>
           <p>
-            Established on October 16, 2020, Vigneshwaran Sleep Solutions has proudly grown into a trusted name in sleep wellness. For nearly five years, our proprietorship firm has been dedicated to the art and science of manufacturing superior quality mattresses and pillows. Our journey began with a simple mission: to provide everyone with access to a healthier, more comfortable sleep experience.
+            Established on October 16, 2020, Sleeponix Industries has proudly grown into a trusted name in sleep wellness. For nearly five years, our proprietorship firm has been dedicated to the art and science of manufacturing superior quality mattresses and pillows. Our journey began with a simple mission: to provide everyone with access to a healthier, more comfortable sleep experience.
           </p>
           
           <h2 className="text-3xl font-headline">Our Craft</h2>
@@ -34,7 +34,7 @@ export default function AboutPage() {
 
           <h2 className="text-3xl font-headline">Our Commitment</h2>
           <p>
-            We are committed to helping you find the perfect sleep solution tailored to your needs. Our registered office is at 106 B, R S Puram, Sivasubramaniam Road, Coimbatore, Tamil Nadu, and we are proud to be a part of this vibrant community. At Vigneshwaran Sleep Solutions, we believe that a good day starts with a good night's sleep, and we are here to make that a reality for you.
+            We are committed to helping you find the perfect sleep solution tailored to your needs. Our registered office is at 106 B, R S Puram, Sivasubramaniam Road, Coimbatore, Tamil Nadu, and we are proud to be a part of this vibrant community. At Sleeponix Industries, we believe that a good day starts with a good night's sleep, and we are here to make that a reality for you.
           </p>
         </div>
       </div>

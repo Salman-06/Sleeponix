@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Vigneshwaran Sleep Solutions",
+  title: "Sleeponix Industries",
   description: "India's leading manufacturer of mattresses and comfort products.",
 };
 

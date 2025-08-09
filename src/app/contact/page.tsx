@@ -27,7 +27,7 @@ export default function ContactPage() {
               <div className="bg-secondary p-3 rounded-full">
                 <Mail className="h-6 w-6 text-primary" />
               </div>
-              <span className="text-muted-foreground">help@vigneshwaran.com</span>
+              <span className="text-muted-foreground">help@sleeponix.com</span>
             </div>
             <div className="flex items-start space-x-4">
               <div className="bg-secondary p-3 rounded-full">
@@ -51,7 +51,7 @@ export default function ContactPage() {
               allowFullScreen={true}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Vigneshwaran Location"
+              title="Sleeponix Industries Location"
             ></iframe>
         </div>
       </div>

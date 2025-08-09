@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Search, MapPin, User, Heart, ShoppingCart, Menu } from "lucide-react";
+import { Search, MapPin, User, Heart, ShoppingCart, Menu, Bed } from "lucide-react";
 import { useState, useEffect } from "react";
 
 import { Button } from "@/components/ui/button";
@@ -49,7 +49,8 @@ export function SiteHeader() {
                 <SheetHeader>
                     <SheetTitle>
                       <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
-                         <span className="font-bold text-lg">Vigneshwaran</span>
+                         <Bed className="h-6 w-6" />
+                         <span className="font-bold text-lg">Sleeponix Industries</span>
                       </Link>
                     </SheetTitle>
                 </SheetHeader>
@@ -73,7 +74,8 @@ export function SiteHeader() {
             </SheetContent>
           </Sheet>
           <Link href="/" className="mr-6 flex items-center space-x-2">
-             <span className="font-bold text-xl">Vigneshwaran</span>
+             <Bed className="h-8 w-8 text-primary" />
+             <span className="sr-only">Sleeponix Industries</span>
           </Link>
         </div>
         

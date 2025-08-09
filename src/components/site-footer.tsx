@@ -8,7 +8,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-                <span className="font-bold text-lg">Vigneshwaran</span>
+                <span className="font-bold text-lg">Sleeponix</span>
             </Link>
             <p className="text-sm">
               India's leading manufacturer of mattresses, pillows, and comfort products.
@@ -56,7 +56,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <h3 className="text-sm font-semibold tracking-wider uppercase">About Vigneshwaran</h3>
+            <h3 className="text-sm font-semibold tracking-wider uppercase">About Sleeponix</h3>
             <ul className="mt-4 space-y-2">
               <li><Link href="/about" className="text-base hover:text-primary">About Us</Link></li>
               <li><Link href="/blog" className="text-base hover:text-primary">Blog</Link></li>
@@ -66,7 +66,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Vigneshwaran Sleep Solutions. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Sleeponix Industries. All rights reserved.</p>
         </div>
       </div>
     </footer>
