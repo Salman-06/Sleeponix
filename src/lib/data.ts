@@ -75,7 +75,7 @@ export const products: Product[] = [
         "Naturally hypoallergenic.",
         "Includes flat sheet, fitted sheet, and two pillowcases."
     ],
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1653479865082-d76a2a906b9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNnx8QmFtYm9vJTIwU2hlZXRzJTIwZm9yJTIwYmVkfGVufDB8fHx8MTc1NDc0NzY1MXww&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "bed sheets",
     gallery: [
       { url: "https://placehold.co/600x400.png", hint: "sheets folded" },
