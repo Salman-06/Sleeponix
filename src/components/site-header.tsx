@@ -47,12 +47,11 @@ export function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
                 <SheetHeader>
-                    <SheetTitle>
+                    <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
                       <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
                          <Bed className="h-6 w-6" />
-                         <span className="font-bold text-lg">Sleeponix Industries</span>
+                         <span className="font-bold text-lg">Sleeponix</span>
                       </Link>
-                    </SheetTitle>
                 </SheetHeader>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
                 <div className="flex flex-col space-y-3">
@@ -75,7 +74,7 @@ export function SiteHeader() {
           </Sheet>
           <Link href="/" className="mr-6 flex items-center space-x-2">
              <Bed className="h-8 w-8 text-primary" />
-             <span className="sr-only">Sleeponix Industries</span>
+             <span className="sr-only">Sleeponix</span>
           </Link>
         </div>
         
