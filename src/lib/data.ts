@@ -154,8 +154,8 @@ export const blogPosts: BlogPost[] = [
     date: "July 15, 2024",
     excerpt: "Explore the different stages of sleep, their functions, and why getting enough quality rest is crucial for your physical and mental health.",
     content: "Diving deep into the realms of sleep, we uncover the intricate dance of REM and non-REM cycles. Each stage plays a vital role, from memory consolidation to physical repair. This article breaks down complex neuroscience into understandable insights, helping you appreciate every moment of your slumber. We'll also touch upon how modern lifestyles disrupt these natural rhythms and what you can do to reclaim your nights.",
-    image: "https://placehold.co/800x400.png",
-    dataAiHint: "brain science"
+    image: "https://images.unsplash.com/photo-1531599033289-ad6235948956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwc2xlZXB8ZW58MHx8fHwxNzU0NzQ4MjIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    dataAiHint: "science sleep"
   },
   {
     id: 2,
@@ -165,8 +165,8 @@ export const blogPosts: BlogPost[] = [
     date: "July 10, 2024",
     excerpt: "Transform your bedroom into the ultimate retreat for rest. Learn about the roles of light, temperature, and sound in sleep hygiene.",
     content: "Your bedroom should be a haven of peace, signaling to your body that it's time to wind down. This guide offers practical tips for optimizing your sleep environment. From choosing the right color palette to investing in blackout curtains and managing electronics, we cover all the bases. A few simple changes can make a world of difference to your sleep quality.",
-    image: "https://placehold.co/800x400.png",
-    dataAiHint: "calm bedroom"
+    image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXR0cmVzc3xlbnwwfHx8fDE3NTQ2NTEwMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    dataAiHint: "cozy bedroom"
   },
   {
     id: 3,
@@ -176,7 +176,7 @@ export const blogPosts: BlogPost[] = [
     date: "July 5, 2024",
     excerpt: "Are you a side, back, or stomach sleeper? Your sleeping position matters when it comes to pillow selection. Find your perfect match.",
     content: "The unsung hero of a good night's sleep is often the pillow. The right one provides crucial support to your neck and spine, preventing pain and stiffness. This comprehensive guide explains the pros and cons of different materials like memory foam, latex, and down. We'll help you assess your needs based on your sleeping style to ensure you're getting the support you deserve.",
-    image: "https://placehold.co/800x400.png",
+    image: "https://images.unsplash.com/photo-1602151838969-982c7a8767e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaWxsb3dzJTIwb24lMjBiZWR8ZW58MHx8fHwxNzU0NzQ4Mjc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "pillows bed"
   },
   {
@@ -187,7 +187,7 @@ export const blogPosts: BlogPost[] = [
     date: "June 28, 2024",
     excerpt: "What you eat and when you eat can significantly impact your sleep. Discover the best and worst foods for a restful night.",
     content: "Nutrition and sleep have a bidirectional relationship. Certain foods contain sleep-promoting substances like melatonin and tryptophan, while others, like caffeine and sugar, can be disruptive. This article explores the science behind how your diet affects your sleep architecture. We provide lists of sleep-friendly foods and suggest meal timing strategies to help you sleep soundly.",
-    image: "https://placehold.co/800x400.png",
+    image: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwZm9vZHxlbnwwfHx8fDE3NTQ3NDgyOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "healthy food"
   },
 ];
