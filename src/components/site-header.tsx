@@ -13,6 +13,7 @@ const navLinks = [
   { href: "/products", label: "Products" },
   { href: "/blog", label: "Blog" },
   { href: "/personalized-solutions", label: "Personalized Solutions" },
+  { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact Us" },
 ];
 
@@ -46,11 +47,12 @@ export function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
                 <SheetHeader>
-                    <SheetTitle>Menu</SheetTitle>
+                    <SheetTitle>
+                      <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
+                         <span className="font-bold text-lg">Vigneshwaran</span>
+                      </Link>
+                    </SheetTitle>
                 </SheetHeader>
-              <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
-                 <span className="font-bold text-lg">Vigneshwaran</span>
-              </Link>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
                 <div className="flex flex-col space-y-3">
                   {isClient && navLinks.map((link) => (

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Facebook, Twitter, Instagram, Youtube } from "lucide-react";
+import { Facebook, Twitter, Instagram, Youtube, Phone, Mail, MapPin } from "lucide-react";
 
 export function SiteFooter() {
   return (
@@ -13,7 +13,17 @@ export function SiteFooter() {
             <p className="text-sm">
               India's leading manufacturer of mattresses, pillows, and comfort products.
             </p>
-            <div className="flex space-x-4">
+             <div className="space-y-2 text-sm">
+                <div className="flex items-center gap-2">
+                    <Phone className="h-4 w-4 text-primary" />
+                    <span>+91 91717 33333</span>
+                </div>
+                <div className="flex items-start gap-2">
+                    <MapPin className="h-4 w-4 text-primary mt-1" />
+                    <span>106 B, R S Puram, Sivasubramaniam Road, Coimbatore, Tamil Nadu</span>
+                </div>
+             </div>
+            <div className="flex space-x-4 pt-2">
               <Link href="#" className="hover:text-primary">
                 <Facebook className="h-5 w-5" />
               </Link>
@@ -48,7 +58,7 @@ export function SiteFooter() {
           <div>
             <h3 className="text-sm font-semibold tracking-wider uppercase">About Vigneshwaran</h3>
             <ul className="mt-4 space-y-2">
-              <li><Link href="#" className="text-base hover:text-primary">About Us</Link></li>
+              <li><Link href="/about" className="text-base hover:text-primary">About Us</Link></li>
               <li><Link href="/blog" className="text-base hover:text-primary">Blog</Link></li>
               <li><Link href="#" className="text-base hover:text-primary">Privacy Policy</Link></li>
               <li><Link href="#" className="text-base hover:text-primary">Terms of Service</Link></li>
@@ -56,7 +66,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Vigneshwaran. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Vigneshwaran Sleep Solutions. All rights reserved.</p>
         </div>
       </div>
     </footer>
