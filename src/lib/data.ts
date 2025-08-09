@@ -115,7 +115,7 @@ export const products: Product[] = [
         "Auto shut-off for safety.",
         "Whisper-quiet operation."
     ],
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1643717715190-98dd7d8a44d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxN3x8QXJvbWF0aGVyYXB5JTIwRGlmZnVzZXJ8ZW58MHx8fHwxNzU0NzQ3NzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "diffuser living room",
     gallery: [
       { url: "https://placehold.co/600x400.png", hint: "diffuser mist" },
@@ -135,7 +135,7 @@ export const products: Product[] = [
         "Thermal insulated for energy savings.",
         "Noise reducing properties."
     ],
-    image: "https://placehold.co/600x400.png",
+    image: "https://images.unsplash.com/photo-1519035350952-38d18a3848cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxDdXJ0YWluc3xlbnwwfHx8fDE3NTQ3NDc3ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "curtains window",
     gallery: [
       { url: "https://placehold.co/600x400.png", hint: "dark room" },
