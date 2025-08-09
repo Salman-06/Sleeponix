@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search, MapPin, User, Heart, ShoppingCart, Menu } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
@@ -19,6 +19,11 @@ const navLinks = [
 export function SiteHeader() {
   const pathname = usePathname();
   const [isSheetOpen, setIsSheetOpen] = useState(false);
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
 
   const closeSheet = () => setIsSheetOpen(false);
 
@@ -41,14 +46,14 @@ export function SiteHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
                 <SheetHeader>
-                    <SheetTitle className="sr-only">Menu</SheetTitle>
+                    <SheetTitle>Menu</SheetTitle>
                 </SheetHeader>
               <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
                  <span className="font-bold text-lg">Vigneshwaran</span>
               </Link>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
                 <div className="flex flex-col space-y-3">
-                  {navLinks.map((link) => (
+                  {isClient && navLinks.map((link) => (
                     <Link
                       key={link.href + link.label}
                       href={link.href}
@@ -71,7 +76,7 @@ export function SiteHeader() {
         </div>
         
         <nav className="hidden items-center space-x-6 text-sm font-medium lg:flex">
-            {navLinks.map((link) => (
+            {isClient && navLinks.map((link) => (
               <Link
                 key={link.href + link.label}
                 href={link.href}
