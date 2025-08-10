@@ -1,3 +1,4 @@
+
 export interface Product {
   id: number;
   name: string;
@@ -154,7 +155,7 @@ export const blogPosts: BlogPost[] = [
     date: "July 15, 2024",
     excerpt: "Explore the different stages of sleep, their functions, and why getting enough quality rest is crucial for your physical and mental health.",
     content: "Diving deep into the realms of sleep, we uncover the intricate dance of REM and non-REM cycles. Each stage plays a vital role, from memory consolidation to physical repair. This article breaks down complex neuroscience into understandable insights, helping you appreciate every moment of your slumber. We'll also touch upon how modern lifestyles disrupt these natural rhythms and what you can do to reclaim your nights.",
-    image: "https://images.unsplash.com/photo-1531599033289-ad6235948956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwc2xlZXB8ZW58MHx8fHwxNzU0NzQ4MjIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    image: "https://images.unsplash.com/photo-1520206183501-b80df61043c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxUaGUlMjBTY2llbmNlJTIwb2YlMjBTbGVlcCUzQSUyMFdoeSUyMEl0JTI3cyUyMFNvJTIwSW1wb3J0YW50fGVufDB8fHx8MTc1NDgyOTIzMXww&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "science sleep"
   },
   {
