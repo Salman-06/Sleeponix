@@ -177,7 +177,7 @@ export const blogPosts: BlogPost[] = [
     date: "July 5, 2024",
     excerpt: "Are you a side, back, or stomach sleeper? Your sleeping position matters when it comes to pillow selection. Find your perfect match.",
     content: "The unsung hero of a good night's sleep is often the pillow. The right one provides crucial support to your neck and spine, preventing pain and stiffness. This comprehensive guide explains the pros and cons of different materials like memory foam, latex, and down. We'll help you assess your needs based on your sleeping style to ensure you're getting the support you deserve.",
-    image: "https://images.unsplash.com/photo-1602151838969-982c7a8767e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaWxsb3dzJTIwb24lMjBiZWR8ZW58MHx8fHwxNzU0NzQ4Mjc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    image: "https://images.unsplash.com/photo-1685122121719-c513a7f1a845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMnx8cElMTE9XfGVufDB8fHx8MTc1NDgyOTMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
     dataAiHint: "pillows bed"
   },
   {
