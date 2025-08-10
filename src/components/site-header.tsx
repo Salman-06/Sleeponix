@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Search, MapPin, User, Heart, ShoppingCart, Menu, Bed } from "lucide-react";
+import { Search, MapPin, User, Heart, ShoppingCart, Menu } from "lucide-react";
 import { useState, useEffect } from "react";
 
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -49,8 +50,7 @@ export function SiteHeader() {
                 <SheetHeader>
                     <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
                       <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
-                         <Bed className="h-6 w-6" />
-                         <span className="font-bold text-lg">Sleeponix</span>
+                         <Image src="https://placehold.co/120x40.png" width={120} height={40} alt="Sleeponix Industries Logo" data-ai-hint="logo" />
                       </Link>
                 </SheetHeader>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
@@ -73,8 +73,7 @@ export function SiteHeader() {
             </SheetContent>
           </Sheet>
           <Link href="/" className="mr-6 flex items-center space-x-2">
-             <Bed className="h-8 w-8 text-primary" />
-             <span className="sr-only">Sleeponix</span>
+             <Image src="https://placehold.co/120x40.png" width={120} height={40} alt="Sleeponix Industries Logo" data-ai-hint="logo" />
           </Link>
         </div>
         

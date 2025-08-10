@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Facebook, Twitter, Instagram, Youtube, Phone, Mail, MapPin } from "lucide-react";
 
 export function SiteFooter() {
@@ -8,7 +9,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-                <span className="font-bold text-lg">Sleeponix</span>
+                <Image src="https://placehold.co/120x40.png" width={120} height={40} alt="Sleeponix Industries Logo" data-ai-hint="logo" />
             </Link>
             <p className="text-sm">
               India's leading manufacturer of mattresses, pillows, and comfort products.
