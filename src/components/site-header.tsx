@@ -50,7 +50,7 @@ export function SiteHeader() {
                 <SheetHeader>
                     <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
                       <Link href="/" className="flex items-center space-x-2" onClick={closeSheet}>
-                         <Image src="https://placehold.co/120x40.png" width={120} height={40} alt="Sleeponix Industries Logo" data-ai-hint="logo" />
+                         <Image src="/sleeponix logo.jpeg" width={70} height={30} alt="Sleeponix Industries Logo" data-ai-hint="logo" />
                       </Link>
                 </SheetHeader>
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
@@ -73,7 +73,7 @@ export function SiteHeader() {
             </SheetContent>
           </Sheet>
           <Link href="/" className="mr-6 flex items-center space-x-2">
-             <Image src="https://placehold.co/120x40.png" width={120} height={40} alt="Sleeponix Industries Logo" data-ai-hint="logo" />
+             <Image src="/sleeponix logo.jpeg" width={70} height={30} alt="Sleeponix Industries Logo" data-ai-hint="logo" />
           </Link>
         </div>
         
